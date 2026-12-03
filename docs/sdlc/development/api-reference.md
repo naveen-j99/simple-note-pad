@@ -7,7 +7,19 @@ _No routes found._
 <!-- sdlc:auto:end endpoints -->
 
 <!-- sdlc:auto:start drift -->
-_Code matches the designed API._
+**Designed but missing:**
+
+- DELETE /notes/{id}
+- GET /auth/me
+- GET /notes
+- GET /notes/{id}
+- PATCH /notes/{id}
+- POST /auth/login
+- POST /auth/logout
+- POST /auth/password-reset/confirm
+- POST /auth/password-reset/request
+- POST /auth/signup
+- POST /notes
 <!-- sdlc:auto:end drift -->
 
 <!-- sdlc:auto:start source -->
